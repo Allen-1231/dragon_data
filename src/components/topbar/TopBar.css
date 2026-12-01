@@ -1,0 +1,30 @@
+.topbar {
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.topbar h1 {
+    font-family: var(--font-family);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
