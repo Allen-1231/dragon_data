@@ -1,26 +1,19 @@
 /* 淺色（預設） */
 :root {
   --bg: #f5f6fa;
-  --card: #ffffff;
   --text: #1f2937;
   --font-family: -apple-system, "Inter", "Noto Sans TC", sans-serif;
-  --accent: #0e7490;
 }
 
 /* 深色：同樣的名字，不同的值 */
 [data-theme="dark"] {
   --bg: #0f172a;
-  --card: #1e293b;
   --text: #e5e7eb;
-  --font-family: -apple-system, "Inter", "Noto Sans TC", sans-serif;
-  --accent: #00d4ff;
 }
 
 body {
   margin: 0;
   background-color: var(--bg);
   color: var(--text);
+  font-family: var(--font-family);
 }
-
-
-

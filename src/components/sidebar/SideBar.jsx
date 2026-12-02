@@ -16,7 +16,7 @@ const SideBar = ({ theme }) => {
   } = antdTheme.useToken();
   return (
     <Layout style={{ minHeight: "100vh" }}>
-      <Sider theme={theme} trigger={null} collapsible collapsed={collapsed}>
+      <Sider theme={theme} trigger={null} collapsible collapsed={collapsed} style={{}}>
         <div className="demo-logo-vertical" />
         <Menu
           theme={theme}
@@ -42,7 +42,7 @@ const SideBar = ({ theme }) => {
         />
       </Sider>
       <Layout>
-        <Header style={{ padding: 0, background: colorBgContainer }}>
+        <Header style={{ padding: 0 }}>
           <Button
             type="text"
             icon={collapsed ? <MenuUnfoldOutlined /> : <MenuFoldOutlined />}

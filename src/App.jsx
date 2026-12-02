@@ -11,17 +11,26 @@ const App = () => {
   }, [theme]);
 
   const isDark = theme === "dark";
-  
+
   return (
     <ConfigProvider
       theme={{
         algorithm: theme === "dark" ? antdTheme.darkAlgorithm : antdTheme.defaultAlgorithm,   // 深色演算法
         token: {
-          colorPrimary: '#00e5c0',
-          colorBgBase: isDark ? '#0f172a' : '#ffffff',
-          colorBgContainer: isDark ? '#1e293b' : '#ffffff',
-          colorBgLayout: isDark ? '#0f172a' : '#f5f6fa',
+          colorPrimary: isDark ? '#00d4ff' : '#0891b2',
+          colorBgBase: isDark ? '#001529' : '#ffffff',
+          colorBgContainer: isDark ? '#0a2540' : '#ffffff',
+          colorBgLayout: isDark ? '#001529' : '#f5f6fa',
           borderRadius: 12,
+        },
+        components: {
+          Layout: {
+            siderBg: isDark ? '#001529' : '#ffffff',
+            headerBg: isDark ? '#001529' : '#ffffff',
+          },
+          Menu: {
+            darkItemBg: '#001529',
+          },
         },
       }}
     >
