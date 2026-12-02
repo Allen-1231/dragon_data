@@ -1,5 +1,6 @@
 import TopBar from "./components/topbar/TopBar";
 import SideBar from "./components/sidebar/SideBar";
+import AppLayout from "./components/AppLayout";
 
 import { ConfigProvider, theme as antdTheme } from 'antd';
 import { useState, useEffect } from 'react';
@@ -34,10 +35,7 @@ const App = () => {
         },
       }}
     >
-      <TopBar theme={theme} setTheme={setTheme} />
-      <div>
-        <SideBar theme={theme} />
-      </div>
+      <AppLayout theme={theme} setTheme={setTheme} />
     </ConfigProvider>
   );
 };
